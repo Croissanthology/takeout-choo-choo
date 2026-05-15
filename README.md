@@ -16,11 +16,19 @@ It's a **macOS** thing (the dashboard uses truecolor ANSI + Safari's xattr metad
 
 ## quick start (with Claude Code)
 
+**git-comfortable path:**
 ```bash
-git clone https://github.com/<your-fork>/takeout-choo-choo
+git clone https://github.com/Croissanthology/takeout-choo-choo
 cd takeout-choo-choo
 claude
 ```
+
+**zip-comfortable path:**
+1. on the GitHub page, click the green **Code** button → **Download ZIP**
+2. double-click the downloaded zip — macOS unpacks it to a `takeout-choo-choo-main/` folder
+3. open Terminal, drag that folder onto the terminal window (it auto-pastes the path)
+4. prefix with `cd ` and hit Enter
+5. run `claude`
 
 Then tell Claude: **"let's back up my google takeout"** — it'll read `CLAUDE.md` and walk you through:
 
