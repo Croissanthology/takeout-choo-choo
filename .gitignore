@@ -1,0 +1,5 @@
+workspace/
+*.log
+*.pid
+nohup.out
+.DS_Store
